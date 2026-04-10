@@ -1,0 +1,29 @@
+.title{
+    &-slogan{
+        @include font-stack(4rem, 800, $white);
+        margin-bottom: 3rem;
+
+        @media screen and (min-width: 768px){
+            font-size: 4.8rem;
+        }
+    }
+
+    &-default{
+        @include font-stack(3rem, 800, $dark);
+        margin-bottom: 4rem;
+        span{
+            &:not([class]){
+                border-bottom: .4rem solid currentColor;
+            }
+        }
+    }
+
+    &-links{
+        @include font-stack(2.4rem, 500, $dark);
+        margin: 2.4rem 0;
+        span{
+            font-weight: 700;
+            display: block;
+        }
+    }
+}

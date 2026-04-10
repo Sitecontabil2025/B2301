@@ -1,0 +1,67 @@
+.btn{
+    @include font-stack(1.6rem, 400, $white);
+    padding: .7rem 2.8rem;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+
+    &-line{
+        @extend .btn;
+        border-color: $white;
+        &:hover{
+            color: $primary;
+            background-color: $white;
+        }
+
+        &-primary{
+            @extend .btn;
+            color: $primary;
+            border-color: $primary;
+            &:hover{
+                color: $white;
+                background-color: $primary;
+            }
+        }
+    }
+
+    &-default{
+        @extend .btn;
+        color: $white;
+        background-color: $primary;
+        border-color: transparent;
+        &:hover{
+            background-color: darken($primary, 10);
+        }
+    }
+
+    &-menu{
+        &-open{
+            @extend .btn;
+            color: $primary;
+            border-color: transparent;
+            // background-color: $dark;
+        }
+    }
+
+    &-dark{
+        @extend .btn;
+        font-size: 1.3rem;
+        background-color: $dark; 
+        &:hover{
+            background-color: darken($dark, 10);
+        }
+    }
+
+    &-whatsapp{
+        @include square(50px);
+        @include flex-center;
+        color: $white;
+        position: fixed;
+        bottom: 1rem;
+        right: 1rem;
+        background-color:#25d366;
+        border-radius: 5rem; 
+        font-size: 2.5rem;
+        z-index: 1000;
+    }
+}

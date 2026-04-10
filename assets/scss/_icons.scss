@@ -1,0 +1,21 @@
+.icon{
+    &-links{
+        font-size: 6rem;
+        color: $primary;
+    }
+
+    &-socialMedia{
+        @include square(40px);
+        @include flex-center;
+        font-size: 1.8rem;
+        color: $primary;
+        background-color: $white;
+        border-radius: 50%;
+        margin: 3px;
+        border: .2rem solid $white;
+        &:hover{
+            background-color: transparent;
+            color: $white;
+        }
+    }
+}

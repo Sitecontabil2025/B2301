@@ -1,0 +1,47 @@
+.container{
+    &-header{
+        @include bg-stack(url(#{$urlImg}bg.png), cover, center, no-repeat);
+        box-shadow: 0 .2rem 1rem .5rem rgba($black, .3);
+        background-color: $primary;
+        min-height: 150px;
+    }
+
+    &-logo{
+        width: 100%;
+        background-color: $white;
+        box-shadow: 0 .2rem 1rem .5rem rgba($black, .3);
+        border-radius: 0 0 3rem 3rem;
+        padding: 1rem;
+    }
+
+    &-info{
+        @extend .container-header;
+        box-shadow: none;
+    }
+
+    &-menu{
+        width: 230px;
+        height: 100%;
+        background-color: $white;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        overflow-y: auto;
+        padding: 1.5rem;
+        transition: all ease .7s;
+        z-index: 100;
+    }
+}
+
+.bg{
+    &-menu{
+        width: 100%;
+        height: 100%;
+        background-color: rgba($black, .3);
+        position: fixed;
+        top: 0;
+        left: 0;
+        display: none;
+        transition: all ease .7s;
+    }
+}

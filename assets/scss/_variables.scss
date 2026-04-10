@@ -1,0 +1,38 @@
+// URLs --------------------
+// Define variáveis para URLs de diretórios de fontes e imagens
+$urlFont: '../fonts/'; // URL do diretório de fontes
+$urlImg: '../images/'; // URL do diretório de imagens
+
+// FONT-FAMILY --------------------
+// Define a família de fontes padrão para o projeto
+$fontFamily: 'Montserrat', sans-serif; // Define a família de fontes como Montserrat, com fallback para sans-serif
+
+// COLORS --------------------
+// Define variáveis para cores utilizadas no projeto
+$primary:   #0c79ab; // Cor primária
+$white:     #FFFFFF; // Branco
+$black:     #000000; // Preto
+$dark:      #363636; // Cinza escuro
+$gray:      #f5f5f5; // Cinza
+
+// COLORS ARRAY --------------------
+// Define um array de cores para facilitar o uso em loops e mixins
+$colors-array:(
+    "primary": $primary, // Cor primária
+    "white": $white, // Branco
+    "black": $black, // Preto
+    "dark": $dark, // Cinza escuro
+    "gray": $gray // Cinza
+);
+
+// FONT SIZE --------------------
+// Define um array de tamanhos de fonte para uso em loops e mixins
+$font-size-array: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; // Tamanhos de fonte disponíveis
+
+// FONT WEIGHT --------------------
+// Define um conjunto de valores para o peso da fonte e estilos disponíveis
+$weights: 100, 200, 300, 400, 500, 600, 700, 800, 900; // Pesos da fonte disponíveis
+
+// FONT STYLE --------------------
+// Define um conjunto de valores para estilos de fonte disponíveis
+$styles: normal, italic, oblique, initial, unset, inherit; // Estilos de fonte disponíveis

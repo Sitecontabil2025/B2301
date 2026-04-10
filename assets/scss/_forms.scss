@@ -1,0 +1,50 @@
+.form{
+    &-lgpd{
+            input, textarea, select, .select2 {
+            display: block;
+            width: 100%;
+            padding: 1rem;
+            font-size: 1.6rem;
+            color: $dark;
+            border: .1rem solid #dadada;
+            border-radius: .5rem;
+            outline: none;
+            margin-bottom: 1.5rem;
+        }
+
+        textarea{
+            resize: none;
+        }
+    }
+
+    &-contact{
+        label{
+            i{
+                @include square(30px);
+                @include flex-center;
+                font-size: 1.6rem;
+                color: $primary;
+                border-bottom: 1px solid $primary;
+            }
+        }
+
+        input, textarea{
+            font-size: 1.3rem;
+            width: 100%;
+            border: none;
+            border-bottom: 1px solid darken($gray, 15);
+            height: 30px;
+            margin-bottom: 1.5rem;
+            padding: .2rem;
+        }
+        textarea{
+            resize: none;
+            height: auto;
+        }
+        div{
+            display: flex;
+            align-items: start;
+            
+        }
+    }
+}

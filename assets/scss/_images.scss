@@ -1,0 +1,13 @@
+.img{
+    width: 100%;
+    height: auto;
+    &-logo{
+        @extend .img;
+        max-width: 260px;
+
+        &-footer{
+            @extend .img-logo;
+            filter: brightness(100);
+        }
+    }
+}

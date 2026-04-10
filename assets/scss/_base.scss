@@ -1,0 +1,47 @@
+// RESET --------------------
+html{
+    font-size: 62.5%;
+}
+
+body{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    font-family: $fontFamily;
+    font-size: 1.6rem;
+    color: $dark;
+}
+
+a{
+    &:not([class]){
+        color: currentColor;
+        &:hover{
+            color: $primary;
+        }
+    }
+    text-decoration: none !important;
+    transition: all ease .7s;
+    cursor: pointer;
+}
+
+input, button, textarea, select{
+    &:focus{
+        outline: none !important;
+        box-shadow: none !important;
+    }
+}
+
+button{
+    background: transparent;
+    border: none;
+    transition: all ease .7s;
+}
+
+// SELECT TEXT --------------------
+::selection{
+    color: $white;
+    background: $primary;
+}
+::-moz-selection{
+    color: $white;
+    background: $primary;
+}

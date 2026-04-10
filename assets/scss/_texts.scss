@@ -1,0 +1,20 @@
+.text{
+    &-slogan{
+        @include font-stack(2rem, 500, $white);
+        margin-bottom: 3rem;
+    }
+
+    &-tag{
+        @include font-stack(1.6rem, 400, $dark, uppercase);
+        margin-bottom: 0;
+    }
+
+    &-numbers{
+        @include font-stack(3rem, 700, $white);
+        margin-bottom: 0;
+
+        @media screen and (min-width: 1240px){
+            font-size: 4rem;
+        }
+    }
+}
